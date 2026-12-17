@@ -41,6 +41,10 @@ button svg{width:1.15em;height:1.15em;flex:none}
 #cursor{display:none}
 #stage.fin #cam{top:auto;bottom:3cqh;right:2.5cqw;transform:none;width:15cqw}
 .gone header{opacity:0}
+#byx{display:flex;width:max-content;align-items:center;gap:.55em;margin-top:1.1em;pointer-events:auto;color:var(--dim);text-decoration:none;font:300 italic max(14px,1.9cqmin)/1 "Fraunces",Georgia,serif;opacity:.85;transition:color .3s,opacity .3s}
+#byx svg{width:.95em;height:.95em}
+#byx:hover,#byx:focus-visible{color:var(--accent);opacity:1}
+.gone #byx,.cfg #byx,.rec #byx{pointer-events:none}
 .cfg header{opacity:0}
 .rec header,.rec footer,.rec footer .row{opacity:0!important;pointer-events:none}
 .rec #panel{display:none}
@@ -93,6 +97,7 @@ input[type=range]{width:100%;accent-color:var(--accent);margin:0}
   <header>
     <h1>Ever<em>gleam</em></h1>
     <p>A tree written in light</p>
+    <a id="byx" href="https://x.com/byghazal_" target="_blank" rel="noopener" title="Ghazal on X"><span>by Ghazal</span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
   </header>
   <div id="gift" aria-live="polite"><b id="gword"></b><span id="gcap"></span></div>
   <div id="cam" hidden><video id="vid" playsinline muted></video><canvas id="hcv"></canvas><div id="glabel"></div></div>

@@ -31,4 +31,4 @@ Then open http://localhost:8000.
 
 ---
 
-Made by Ghazal.
+Made by Ghazal · [X: @byghazal_](https://x.com/byghazal_)
